@@ -1,0 +1,87 @@
+# =============================================================
+# Daten und Modelle — bewusst NICHT versionieren
+# =============================================================
+# Eigene Korpus-Texte und Trainingsdaten
+data/korpus/*
+data/output/*
+data/**/*.jsonl
+data/**/*.txt
+!data/korpus/.gitkeep
+!data/output/.gitkeep
+!examples/beispiel_korpus_eintrag.txt
+!examples/beispiel_training_data.jsonl
+
+# Modelle aller Art
+*.safetensors
+*.bin
+*.gguf
+*.pt
+*.pth
+*.ckpt
+
+# LoRA-Adapter-Ordner
+**/output_*/
+**/checkpoint-*/
+**/merged-*/
+**/*-gguf/
+
+# =============================================================
+# Python
+# =============================================================
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+
+# Virtuelle Umgebungen — werden lokal angelegt, nicht versioniert
+venv/
+venv-*/
+.venv/
+env/
+.env/
+
+# =============================================================
+# IDE / Editor
+# =============================================================
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+Thumbs.db
+
+# =============================================================
+# Logs und temporäre Dateien
+# =============================================================
+*.log
+logs/
+tmp/
+temp/
+nohup.out
+
+# =============================================================
+# Konfiguration mit Zugangsdaten
+# =============================================================
+# Persönliche Konfiguration (Pfade, evtl. HuggingFace-Token)
+.env
+.env.local
+config.local.sh
+*.secret
+
+# =============================================================
+# Ollama / HuggingFace Caches (falls jemand im Repo arbeitet)
+# =============================================================
+.ollama/
+.cache/
+.huggingface/
+
+# =============================================================
+# Build-Artefakte von llama.cpp (wenn jemand es ins Repo legt)
+# =============================================================
+llama.cpp/build/
+llama.cpp/

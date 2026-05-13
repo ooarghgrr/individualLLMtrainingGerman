@@ -1,0 +1,2 @@
+# Dieser Ordner enthält Pipeline-Outputs: Trainingsdaten, Adapter, GGUFs.
+# Inhalt wird durch .gitignore vom Versionieren ausgeschlossen.

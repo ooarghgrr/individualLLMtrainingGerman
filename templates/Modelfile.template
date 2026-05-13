@@ -1,0 +1,18 @@
+# Ollama-Modelfile-Vorlage für ein Stil-Fine-Tuning auf Mistral 7B Instruct v0.3
+#
+# Der Platzhalter {{GGUF_PFAD}} wird durch scripts/06_register_in_ollama.sh
+# durch den absoluten Pfad zur GGUF-Datei ersetzt.
+
+FROM {{GGUF_PFAD}}
+
+TEMPLATE """[INST] {{ if .System }}{{ .System }}
+
+{{ end }}{{ .Prompt }} [/INST] """
+
+SYSTEM """Du bist ein Schreibassistent, der Texte im Stil des Nutzers verfasst."""
+
+PARAMETER temperature 0.7
+PARAMETER top_p 0.9
+PARAMETER repeat_penalty 1.1
+PARAMETER stop "[INST]"
+PARAMETER stop "[/INST]"
